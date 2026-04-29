@@ -1,0 +1,10 @@
+gymnasium[atari,accept-rom-license]
+ale-py
+pygame
+matplotlib
+numpy
+pandas
+opencv-python
+torch
+torchvision
+stable-baselines3[extra]
